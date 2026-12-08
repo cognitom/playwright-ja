@@ -22,7 +22,10 @@ ADD --chmod=644 --checksum=sha256:50ab8dd54680d3473f649c9db86fece88434d097c78344
     ${GOOGLE_FONTS}/robotomono/OFL.txt /usr/share/fonts/truetype/roboto-mono/OFL.txt
 
 COPY fonts.conf /etc/fonts/local.conf
-RUN fc-cache -f
+# ADD --chmod は親ディレクトリにも 644 を付けてしまい、root 以外から中を読めないので直す
+RUN chmod 755 /usr/share/fonts/truetype/roboto /usr/share/fonts/truetype/roboto-mono \
+ && chmod 644 /usr/share/fonts/truetype/roboto/* /usr/share/fonts/truetype/roboto-mono/* \
+ && fc-cache -f
 
 RUN npm install -g --no-audit --no-fund \
       playwright@${PLAYWRIGHT_VERSION} \
