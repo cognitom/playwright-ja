@@ -1,6 +1,6 @@
 # playwright-ja
 
-日本語フォント入りの Playwright のイメージ。`mcr.microsoft.com/playwright` に Noto Sans CJK を足し、`lang=ja` の sans-serif を Noto Sans CJK JP にしてある。`playwright` と `@playwright/test` をグローバルに入れてある。
+日本語フォント入りの Playwright のイメージ。`mcr.microsoft.com/playwright` に Noto Sans CJK を足し、`lang=ja` の sans-serif を Noto Sans CJK JP にしてある。欧文用に Roboto（400・500・600）と Roboto Mono（400）も入れてある（google/fonts の可変フォント。ライセンスの OFL はフォントと同じ場所にある）。`playwright` と `@playwright/test` をグローバルに入れてある。
 
 ## 使い方
 
