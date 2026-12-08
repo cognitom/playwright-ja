@@ -1,3 +1,4 @@
+# syntax=docker/dockerfile:1
 # Playwright の版はここだけで決める (イメージのタグもここから取る)
 ARG PLAYWRIGHT_VERSION=1.65.2
 
