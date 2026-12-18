@@ -7,7 +7,7 @@
 ```yaml
 services:
   browser:
-    image: ghcr.io/cognitom/playwright-ja:1.65.2
+    image: ghcr.io/cognitom/playwright-ja:1.66.0
     working_dir: /repo
     volumes:
       - .:/repo

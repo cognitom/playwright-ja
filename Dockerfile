@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Playwright の版はここだけで決める (イメージのタグもここから取る)
-ARG PLAYWRIGHT_VERSION=1.65.2
+ARG PLAYWRIGHT_VERSION=1.66.0
 
 FROM mcr.microsoft.com/playwright:v${PLAYWRIGHT_VERSION}-noble
 ARG PLAYWRIGHT_VERSION
