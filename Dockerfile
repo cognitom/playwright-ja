@@ -32,6 +32,8 @@ RUN npm install -g --no-audit --no-fund \
       @playwright/test@${PLAYWRIGHT_VERSION} \
  && npm cache clean --force
 
-ENV NODE_PATH=/usr/lib/node_modules
+ENV NODE_PATH=/usr/local/lib/node_modules
+# ベースイメージが Node.js の置き場所を変えたら、ここでビルドを落とす
+RUN node -e "require('playwright'); require('@playwright/test')"
 
 LABEL org.opencontainers.image.source=https://github.com/cognitom/playwright-ja
