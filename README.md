@@ -14,7 +14,7 @@ services:
     command: sleep infinity
 ```
 
-`NODE_PATH=/usr/lib/node_modules` を設定してあるので、スクリプトの `require('playwright')` がそのまま通る。テストは `playwright test` で回す。
+`NODE_PATH=/usr/local/lib/node_modules` を設定してあるので、スクリプトの `require('playwright')` がそのまま通る。テストは `playwright test` で回す。
 
 ## 版を上げる
 
